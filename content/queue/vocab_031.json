@@ -1,0 +1,16 @@
+{
+  "theme": "状態の形容詞",
+  "hook": "복잡하다",
+  "words": [
+    {"word": "두껍다", "reading": "トゥッコプタ", "meaning": "厚い", "example": "책이 두꺼워요.", "example_ja": "本が厚いです。"},
+    {"word": "얇다", "reading": "ヤルタ", "meaning": "薄い", "example": "옷이 얇아요.", "example_ja": "服が薄いです。"},
+    {"word": "단단하다", "reading": "タンダナダ", "meaning": "硬い", "example": "빵이 단단해요.", "example_ja": "パンが硬いです。"},
+    {"word": "시원하다", "reading": "シウォナダ", "meaning": "涼しい、さっぱりする", "example": "바람이 시원해요.", "example_ja": "風が涼しいです。"},
+    {"word": "따뜻하다", "reading": "ッタットゥタダ", "meaning": "暖かい", "example": "방이 따뜻해요.", "example_ja": "部屋が暖かいです。"},
+    {"word": "복잡하다", "reading": "ポッチャパダ", "meaning": "複雑だ、混雑する", "example": "길이 복잡해요.", "example_ja": "道が混雑しています。"},
+    {"word": "간단하다", "reading": "カンダナダ", "meaning": "簡単だ", "example": "방법이 간단해요.", "example_ja": "方法が簡単です。"},
+    {"word": "편하다", "reading": "ピョナダ", "meaning": "楽だ", "example": "의자가 편해요.", "example_ja": "いすが楽です。"},
+    {"word": "불편하다", "reading": "プルピョナダ", "meaning": "不便だ", "example": "교통이 불편해요.", "example_ja": "交通が不便です。"},
+    {"word": "위험하다", "reading": "ウィホマダ", "meaning": "危険だ", "example": "밤길이 위험해요.", "example_ja": "夜道が危険です。"}
+  ]
+}

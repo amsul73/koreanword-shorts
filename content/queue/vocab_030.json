@@ -1,0 +1,16 @@
+{
+  "theme": "よく使う動詞",
+  "hook": "꺼내다",
+  "words": [
+    {"word": "찾다", "reading": "チャッタ", "meaning": "探す", "example": "열쇠를 찾아요.", "example_ja": "鍵を探します。"},
+    {"word": "잃다", "reading": "イルタ", "meaning": "失う", "example": "지갑을 잃었어요.", "example_ja": "財布をなくしました。"},
+    {"word": "넣다", "reading": "ノタ", "meaning": "入れる", "example": "가방에 넣었어요.", "example_ja": "かばんに入れました。"},
+    {"word": "꺼내다", "reading": "ッコネダ", "meaning": "取り出す", "example": "책을 꺼냈어요.", "example_ja": "本を取り出しました。"},
+    {"word": "던지다", "reading": "トンジダ", "meaning": "投げる", "example": "공을 던졌어요.", "example_ja": "ボールを投げました。"},
+    {"word": "잡다", "reading": "チャプタ", "meaning": "つかむ", "example": "손을 잡았어요.", "example_ja": "手をつかみました。"},
+    {"word": "밀다", "reading": "ミルダ", "meaning": "押す", "example": "문을 밀었어요.", "example_ja": "ドアを押しました。"},
+    {"word": "당기다", "reading": "タンギダ", "meaning": "引く", "example": "문을 당기세요.", "example_ja": "ドアを引いてください。"},
+    {"word": "세우다", "reading": "セウダ", "meaning": "止める、立てる", "example": "차를 세웠어요.", "example_ja": "車を止めました。"},
+    {"word": "접다", "reading": "チョプタ", "meaning": "折る", "example": "종이를 접어요.", "example_ja": "紙を折ります。"}
+  ]
+}

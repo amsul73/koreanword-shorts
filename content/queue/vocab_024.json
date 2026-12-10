@@ -1,0 +1,16 @@
+{
+  "theme": "職場で",
+  "hook": "부장님",
+  "words": [
+    {"word": "부장님", "reading": "プジャンニム", "meaning": "部長", "example": "부장님이 부르세요.", "example_ja": "部長が呼んでいます。"},
+    {"word": "동료", "reading": "トンニョ", "meaning": "同僚", "example": "동료와 점심을 먹어요.", "example_ja": "同僚と昼食を食べます。"},
+    {"word": "출근", "reading": "チュルグン", "meaning": "出勤", "example": "아홉 시에 출근해요.", "example_ja": "九時に出勤します。"},
+    {"word": "퇴근", "reading": "トェグン", "meaning": "退勤", "example": "벌써 퇴근했어요.", "example_ja": "もう退勤しました。"},
+    {"word": "야근", "reading": "ヤグン", "meaning": "残業", "example": "어제 야근했어요.", "example_ja": "昨日残業しました。"},
+    {"word": "서류", "reading": "ソリュ", "meaning": "書類", "example": "서류를 준비했어요.", "example_ja": "書類を準備しました。"},
+    {"word": "보고", "reading": "ポゴ", "meaning": "報告", "example": "보고가 끝났어요.", "example_ja": "報告が終わりました。"},
+    {"word": "휴가", "reading": "ヒュガ", "meaning": "休暇", "example": "다음 주에 휴가예요.", "example_ja": "来週休暇です。"},
+    {"word": "회식", "reading": "フェシク", "meaning": "会食", "example": "오늘 회식이 있어요.", "example_ja": "今日会食があります。"},
+    {"word": "명함", "reading": "ミョンハム", "meaning": "名刺", "example": "명함을 주고받았어요.", "example_ja": "名刺を交換しました。"}
+  ]
+}

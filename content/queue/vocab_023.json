@@ -1,0 +1,16 @@
+{
+  "theme": "運転と交通ルール",
+  "hook": "횡단보도",
+  "words": [
+    {"word": "운전", "reading": "ウンジョン", "meaning": "運転", "example": "운전을 조심하세요.", "example_ja": "運転に気をつけてください。"},
+    {"word": "면허", "reading": "ミョノ", "meaning": "免許", "example": "면허를 땄어요.", "example_ja": "免許を取りました。"},
+    {"word": "주차", "reading": "チュチャ", "meaning": "駐車", "example": "주차할 곳이 없어요.", "example_ja": "駐車する所がありません。"},
+    {"word": "신호등", "reading": "シノドゥン", "meaning": "信号", "example": "신호등이 빨간색이에요.", "example_ja": "信号が赤です。"},
+    {"word": "횡단보도", "reading": "フェンダンボド", "meaning": "横断歩道", "example": "횡단보도로 건너세요.", "example_ja": "横断歩道を渡ってください。"},
+    {"word": "막히다", "reading": "マキダ", "meaning": "混む", "example": "길이 막혀요.", "example_ja": "道が混んでいます。"},
+    {"word": "속도", "reading": "ソット", "meaning": "速度", "example": "속도를 줄이세요.", "example_ja": "速度を落としてください。"},
+    {"word": "안전", "reading": "アンジョン", "meaning": "安全", "example": "안전이 제일이에요.", "example_ja": "安全が一番です。"},
+    {"word": "사고", "reading": "サゴ", "meaning": "事故", "example": "사고가 났어요.", "example_ja": "事故が起きました。"},
+    {"word": "밟다", "reading": "パプタ", "meaning": "踏む", "example": "브레이크를 밟았어요.", "example_ja": "ブレーキを踏みました。"}
+  ]
+}

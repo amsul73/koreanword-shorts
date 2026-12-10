@@ -1,0 +1,16 @@
+{
+  "theme": "学校生活",
+  "hook": "동아리",
+  "words": [
+    {"word": "수업", "reading": "スオプ", "meaning": "授業", "example": "수업이 끝났어요.", "example_ja": "授業が終わりました。"},
+    {"word": "방학", "reading": "パンハク", "meaning": "長期休み", "example": "방학이 기다려져요.", "example_ja": "休みが待ち遠しいです。"},
+    {"word": "발표", "reading": "パルピョ", "meaning": "発表", "example": "내일 발표가 있어요.", "example_ja": "明日発表があります。"},
+    {"word": "성적", "reading": "ソンジョク", "meaning": "成績", "example": "성적이 올랐어요.", "example_ja": "成績が上がりました。"},
+    {"word": "졸업", "reading": "チョロプ", "meaning": "卒業", "example": "내년에 졸업해요.", "example_ja": "来年卒業します。"},
+    {"word": "입학", "reading": "イパク", "meaning": "入学", "example": "삼월에 입학했어요.", "example_ja": "三月に入学しました。"},
+    {"word": "동아리", "reading": "トンアリ", "meaning": "サークル", "example": "동아리에 들었어요.", "example_ja": "サークルに入りました。"},
+    {"word": "선배", "reading": "ソンベ", "meaning": "先輩", "example": "선배가 도와줬어요.", "example_ja": "先輩が助けてくれました。"},
+    {"word": "후배", "reading": "フベ", "meaning": "後輩", "example": "후배와 밥을 먹었어요.", "example_ja": "後輩とごはんを食べました。"},
+    {"word": "전공", "reading": "チョンゴン", "meaning": "専攻", "example": "전공이 뭐예요?", "example_ja": "専攻は何ですか。"}
+  ]
+}

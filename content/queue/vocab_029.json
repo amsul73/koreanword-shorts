@@ -1,0 +1,16 @@
+{
+  "theme": "数と量",
+  "hook": "부족하다",
+  "words": [
+    {"word": "개", "reading": "ケ", "meaning": "〜個", "example": "사과 세 개 주세요.", "example_ja": "りんご三個ください。"},
+    {"word": "명", "reading": "ミョン", "meaning": "〜名", "example": "모두 네 명이에요.", "example_ja": "全部で四名です。"},
+    {"word": "번", "reading": "ポン", "meaning": "〜回", "example": "두 번 갔어요.", "example_ja": "二回行きました。"},
+    {"word": "잔", "reading": "チャン", "meaning": "〜杯", "example": "커피 한 잔 주세요.", "example_ja": "コーヒー一杯ください。"},
+    {"word": "권", "reading": "クォン", "meaning": "〜冊", "example": "책 두 권을 샀어요.", "example_ja": "本を二冊買いました。"},
+    {"word": "마리", "reading": "マリ", "meaning": "〜匹", "example": "고양이 한 마리가 있어요.", "example_ja": "ねこが一匹います。"},
+    {"word": "반", "reading": "パン", "meaning": "半分", "example": "반만 주세요.", "example_ja": "半分だけください。"},
+    {"word": "전부", "reading": "チョンブ", "meaning": "全部", "example": "전부 얼마예요?", "example_ja": "全部でいくらですか。"},
+    {"word": "남다", "reading": "ナムタ", "meaning": "残る", "example": "돈이 조금 남았어요.", "example_ja": "お金が少し残りました。"},
+    {"word": "부족하다", "reading": "プジョカダ", "meaning": "足りない", "example": "시간이 부족해요.", "example_ja": "時間が足りません。"}
+  ]
+}

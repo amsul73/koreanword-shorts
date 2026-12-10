@@ -1,0 +1,16 @@
+{
+  "theme": "夜のルーティン",
+  "hook": "잠들다",
+  "words": [
+    {"word": "저녁", "reading": "チョニョク", "meaning": "夕方、夕食", "example": "저녁을 먹어요.", "example_ja": "夕食を食べます。"},
+    {"word": "씻다", "reading": "ッシッタ", "meaning": "洗う", "example": "손을 씻어요.", "example_ja": "手を洗います。"},
+    {"word": "샤워", "reading": "シャウォ", "meaning": "シャワー", "example": "샤워를 했어요.", "example_ja": "シャワーを浴びました。"},
+    {"word": "눕다", "reading": "ヌプタ", "meaning": "横になる", "example": "침대에 누웠어요.", "example_ja": "ベッドに横になりました。"},
+    {"word": "잠들다", "reading": "チャムドゥルダ", "meaning": "寝付く", "example": "금방 잠들었어요.", "example_ja": "すぐ寝付きました。"},
+    {"word": "꿈", "reading": "ックム", "meaning": "夢", "example": "어젯밤에 꿈을 꿨어요.", "example_ja": "昨夜夢を見ました。"},
+    {"word": "불", "reading": "プル", "meaning": "明かり", "example": "불을 켜 주세요.", "example_ja": "明かりをつけてください。"},
+    {"word": "끄다", "reading": "ックダ", "meaning": "消す", "example": "불을 껐어요.", "example_ja": "明かりを消しました。"},
+    {"word": "일찍", "reading": "イルッチク", "meaning": "早く", "example": "오늘은 일찍 잤어요.", "example_ja": "今日は早く寝ました。"},
+    {"word": "하품", "reading": "ハプム", "meaning": "あくび", "example": "하품이 나요.", "example_ja": "あくびが出ます。"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "theme": "市場で",
+  "hook": "신선하다",
+  "words": [
+    {"word": "시장", "reading": "シジャン", "meaning": "市場", "example": "시장에 갔어요.", "example_ja": "市場に行きました。"},
+    {"word": "깎다", "reading": "ッカッタ", "meaning": "値切る", "example": "가격을 깎았어요.", "example_ja": "値段をまけてもらいました。"},
+    {"word": "덤", "reading": "トム", "meaning": "おまけ", "example": "덤으로 더 주셨어요.", "example_ja": "おまけにもっとくれました。"},
+    {"word": "봉지", "reading": "ポンジ", "meaning": "袋", "example": "봉지에 담아 주세요.", "example_ja": "袋に入れてください。"},
+    {"word": "신선하다", "reading": "シンソナダ", "meaning": "新鮮だ", "example": "생선이 신선해요.", "example_ja": "魚が新鮮です。"},
+    {"word": "저울", "reading": "チョウル", "meaning": "はかり", "example": "저울에 달아 주세요.", "example_ja": "はかりで量ってください。"},
+    {"word": "단골", "reading": "タンゴル", "meaning": "常連", "example": "여기 단골이에요.", "example_ja": "ここの常連です。"},
+    {"word": "팔다", "reading": "パルダ", "meaning": "売る", "example": "과일을 팔아요.", "example_ja": "果物を売ります。"},
+    {"word": "손님", "reading": "ソンニム", "meaning": "客", "example": "손님이 많아요.", "example_ja": "客が多いです。"},
+    {"word": "주인", "reading": "チュイン", "meaning": "店主", "example": "주인이 친절해요.", "example_ja": "店主が親切です。"}
+  ]
+}

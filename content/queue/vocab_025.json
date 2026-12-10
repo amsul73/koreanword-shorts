@@ -1,0 +1,16 @@
+{
+  "theme": "料理をする",
+  "hook": "참기름",
+  "words": [
+    {"word": "끓이다", "reading": "ックリダ", "meaning": "沸かす、煮る", "example": "물을 끓여요.", "example_ja": "お湯を沸かします。"},
+    {"word": "볶다", "reading": "ポッタ", "meaning": "炒める", "example": "야채를 볶아요.", "example_ja": "野菜を炒めます。"},
+    {"word": "굽다", "reading": "クプタ", "meaning": "焼く", "example": "고기를 구워요.", "example_ja": "肉を焼きます。"},
+    {"word": "썰다", "reading": "ッソルダ", "meaning": "切る", "example": "양파를 썰었어요.", "example_ja": "たまねぎを切りました。"},
+    {"word": "간장", "reading": "カンジャン", "meaning": "醤油", "example": "간장을 조금 넣어요.", "example_ja": "醤油を少し入れます。"},
+    {"word": "참기름", "reading": "チャムギルム", "meaning": "ごま油", "example": "참기름 냄새가 좋아요.", "example_ja": "ごま油の香りがいいです。"},
+    {"word": "마늘", "reading": "マヌル", "meaning": "にんにく", "example": "마늘을 다져요.", "example_ja": "にんにくを刻みます。"},
+    {"word": "냄비", "reading": "ネムビ", "meaning": "鍋", "example": "냄비가 뜨거워요.", "example_ja": "鍋が熱いです。"},
+    {"word": "프라이팬", "reading": "プライペン", "meaning": "フライパン", "example": "프라이팬에 구워요.", "example_ja": "フライパンで焼きます。"},
+    {"word": "레시피", "reading": "レシピ", "meaning": "レシピ", "example": "레시피를 찾았어요.", "example_ja": "レシピを見つけました。"}
+  ]
+}

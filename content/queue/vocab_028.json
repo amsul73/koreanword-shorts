@@ -1,0 +1,16 @@
+{
+  "theme": "自然と動物",
+  "hook": "햇빛",
+  "words": [
+    {"word": "산", "reading": "サン", "meaning": "山", "example": "산에 올라갔어요.", "example_ja": "山に登りました。"},
+    {"word": "바다", "reading": "パダ", "meaning": "海", "example": "바다가 보여요.", "example_ja": "海が見えます。"},
+    {"word": "강", "reading": "カン", "meaning": "川", "example": "강을 건넜어요.", "example_ja": "川を渡りました。"},
+    {"word": "하늘", "reading": "ハヌル", "meaning": "空", "example": "하늘이 맑아요.", "example_ja": "空が晴れています。"},
+    {"word": "별", "reading": "ピョル", "meaning": "星", "example": "별이 많이 보여요.", "example_ja": "星がたくさん見えます。"},
+    {"word": "달", "reading": "タル", "meaning": "月", "example": "달이 밝아요.", "example_ja": "月が明るいです。"},
+    {"word": "꽃", "reading": "ッコッ", "meaning": "花", "example": "꽃이 피었어요.", "example_ja": "花が咲きました。"},
+    {"word": "나무", "reading": "ナム", "meaning": "木", "example": "나무가 커요.", "example_ja": "木が大きいです。"},
+    {"word": "벌레", "reading": "ポルレ", "meaning": "虫", "example": "벌레가 있어요.", "example_ja": "虫がいます。"},
+    {"word": "햇빛", "reading": "ヘッピッ", "meaning": "日差し", "example": "햇빛이 강해요.", "example_ja": "日差しが強いです。"}
+  ]
+}
