@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "月",
+  "hook": "유월",
+  "words": [
+    {"word": "일월", "reading": "イルォル", "meaning": "1月", "example": "일월은 추워요.", "example_ja": "1月は寒いです。"},
+    {"word": "이월", "reading": "イウォル", "meaning": "2月", "example": "이월에 눈이 와요.", "example_ja": "2月に雪が降ります。"},
+    {"word": "삼월", "reading": "サムォル", "meaning": "3月", "example": "삼월에 꽃이 펴요.", "example_ja": "3月に花が咲きます。"},
+    {"word": "사월", "reading": "サウォル", "meaning": "4月", "example": "사월은 따뜻해요.", "example_ja": "4月は暖かいです。"},
+    {"word": "오월", "reading": "オウォル", "meaning": "5月", "example": "오월에 여행을 가요.", "example_ja": "5月に旅行に行きます。"},
+    {"word": "유월", "reading": "ユウォル", "meaning": "6月", "example": "유월에 장마가 와요.", "example_ja": "6月に梅雨が来ます。"},
+    {"word": "칠월", "reading": "チルォル", "meaning": "7月", "example": "칠월은 더워요.", "example_ja": "7月は暑いです。"},
+    {"word": "팔월", "reading": "パルォル", "meaning": "8月", "example": "팔월에 바다에 가요.", "example_ja": "8月に海に行きます。"},
+    {"word": "구월", "reading": "クウォル", "meaning": "9月", "example": "구월은 시원해요.", "example_ja": "9月は涼しいです。"},
+    {"word": "시월", "reading": "シウォル", "meaning": "10月", "example": "시월에 단풍이 들어요.", "example_ja": "10月に紅葉します。"}
+  ]
+}

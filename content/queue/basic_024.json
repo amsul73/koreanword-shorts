@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "飲み物",
+  "hook": "음료수",
+  "words": [
+    {"word": "주스", "reading": "チュス", "meaning": "ジュース", "example": "주스를 마셔요.", "example_ja": "ジュースを飲みます。"},
+    {"word": "녹차", "reading": "ノッチャ", "meaning": "緑茶", "example": "녹차가 따뜻해요.", "example_ja": "緑茶が温かいです。"},
+    {"word": "콜라", "reading": "コルラ", "meaning": "コーラ", "example": "콜라를 샀어요.", "example_ja": "コーラを買いました。"},
+    {"word": "맥주", "reading": "メッチュ", "meaning": "ビール", "example": "맥주를 마셔요.", "example_ja": "ビールを飲みます。"},
+    {"word": "사이다", "reading": "サイダ", "meaning": "サイダー", "example": "사이다가 시원해요.", "example_ja": "サイダーが冷たいです。"},
+    {"word": "생수", "reading": "センス", "meaning": "ミネラルウォーター", "example": "생수 한 병 주세요.", "example_ja": "水を一本ください。"},
+    {"word": "음료수", "reading": "ウムニョス", "meaning": "飲み物", "example": "음료수가 뭐 있어요?", "example_ja": "飲み物は何がありますか。"},
+    {"word": "컵", "reading": "コプ", "meaning": "コップ", "example": "컵에 따라요.", "example_ja": "コップに注ぎます。"},
+    {"word": "병", "reading": "ピョン", "meaning": "びん", "example": "병이 비었어요.", "example_ja": "びんが空です。"},
+    {"word": "얼음", "reading": "オルム", "meaning": "氷", "example": "얼음을 넣어 주세요.", "example_ja": "氷を入れてください。"}
+  ]
+}

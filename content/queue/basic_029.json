@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "身の回りの物",
+  "hook": "목걸이",
+  "words": [
+    {"word": "손수건", "reading": "ソンスゴン", "meaning": "ハンカチ", "example": "손수건을 꺼냈어요.", "example_ja": "ハンカチを出しました。"},
+    {"word": "반지", "reading": "パンジ", "meaning": "指輪", "example": "반지가 예뻐요.", "example_ja": "指輪がきれいです。"},
+    {"word": "목걸이", "reading": "モッコリ", "meaning": "ネックレス", "example": "목걸이를 했어요.", "example_ja": "ネックレスをしました。"},
+    {"word": "귀걸이", "reading": "クィゴリ", "meaning": "イヤリング", "example": "귀걸이를 샀어요.", "example_ja": "イヤリングを買いました。"},
+    {"word": "빗", "reading": "ピッ", "meaning": "くし", "example": "빗으로 머리를 빗어요.", "example_ja": "くしで髪をとかします。"},
+    {"word": "수건", "reading": "スゴン", "meaning": "タオル", "example": "수건으로 닦아요.", "example_ja": "タオルで拭きます。"},
+    {"word": "비누", "reading": "ピヌ", "meaning": "せっけん", "example": "비누로 씻어요.", "example_ja": "せっけんで洗います。"},
+    {"word": "칫솔", "reading": "チッソル", "meaning": "歯ブラシ", "example": "칫솔이 필요해요.", "example_ja": "歯ブラシが必要です。"},
+    {"word": "치약", "reading": "チヤク", "meaning": "歯みがき粉", "example": "치약을 짜요.", "example_ja": "歯みがき粉を出します。"},
+    {"word": "휴지", "reading": "ヒュジ", "meaning": "ティッシュ", "example": "휴지 좀 주세요.", "example_ja": "ティッシュをください。"}
+  ]
+}

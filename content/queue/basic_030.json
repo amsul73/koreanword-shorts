@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "動詞3",
+  "hook": "생각하다",
+  "words": [
+    {"word": "만들다", "reading": "マンドゥルダ", "meaning": "作る", "example": "요리를 만들어요.", "example_ja": "料理を作ります。"},
+    {"word": "자르다", "reading": "チャルダ", "meaning": "切る", "example": "종이를 잘라요.", "example_ja": "紙を切ります。"},
+    {"word": "붙이다", "reading": "プチダ", "meaning": "貼る", "example": "사진을 붙여요.", "example_ja": "写真を貼ります。"},
+    {"word": "그리다", "reading": "クリダ", "meaning": "描く", "example": "그림을 그려요.", "example_ja": "絵を描きます。"},
+    {"word": "춤추다", "reading": "チュムチュダ", "meaning": "踊る", "example": "같이 춤춰요.", "example_ja": "一緒に踊ります。"},
+    {"word": "생각하다", "reading": "センガカダ", "meaning": "考える", "example": "잘 생각해요.", "example_ja": "よく考えます。"},
+    {"word": "말하다", "reading": "マラダ", "meaning": "話す", "example": "천천히 말해요.", "example_ja": "ゆっくり話します。"},
+    {"word": "묻다", "reading": "ムッタ", "meaning": "尋ねる", "example": "길을 물어요.", "example_ja": "道を尋ねます。"},
+    {"word": "대답하다", "reading": "テダパダ", "meaning": "答える", "example": "크게 대답해요.", "example_ja": "大きく答えます。"},
+    {"word": "알다", "reading": "アルダ", "meaning": "知る", "example": "저도 알아요.", "example_ja": "私も知っています。"}
+  ]
+}

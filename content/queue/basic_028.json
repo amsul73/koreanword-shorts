@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "台所用品",
+  "hook": "숟가락",
+  "words": [
+    {"word": "숟가락", "reading": "スッカラク", "meaning": "スプーン", "example": "숟가락 주세요.", "example_ja": "スプーンをください。"},
+    {"word": "포크", "reading": "ポク", "meaning": "フォーク", "example": "포크로 먹어요.", "example_ja": "フォークで食べます。"},
+    {"word": "칼", "reading": "カル", "meaning": "包丁", "example": "칼이 날카로워요.", "example_ja": "包丁が鋭いです。"},
+    {"word": "도마", "reading": "トマ", "meaning": "まな板", "example": "도마 위에 놓아요.", "example_ja": "まな板の上に置きます。"},
+    {"word": "그릇", "reading": "クルッ", "meaning": "器", "example": "그릇이 커요.", "example_ja": "器が大きいです。"},
+    {"word": "접시", "reading": "チョプシ", "meaning": "皿", "example": "접시를 닦아요.", "example_ja": "皿を拭きます。"},
+    {"word": "수저", "reading": "スジョ", "meaning": "さじと箸", "example": "수저를 놓아요.", "example_ja": "さじと箸を並べます。"},
+    {"word": "주전자", "reading": "チュジョンジャ", "meaning": "やかん", "example": "주전자에 물을 끓여요.", "example_ja": "やかんでお湯を沸かします。"},
+    {"word": "행주", "reading": "ヘンジュ", "meaning": "ふきん", "example": "행주로 닦아요.", "example_ja": "ふきんで拭きます。"},
+    {"word": "쓰레기통", "reading": "ッスレギトン", "meaning": "ごみ箱", "example": "쓰레기통에 버려요.", "example_ja": "ごみ箱に捨てます。"}
+  ]
+}

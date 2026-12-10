@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "服",
+  "hook": "목도리",
+  "words": [
+    {"word": "바지", "reading": "パジ", "meaning": "ズボン", "example": "바지를 입어요.", "example_ja": "ズボンをはきます。"},
+    {"word": "치마", "reading": "チマ", "meaning": "スカート", "example": "치마가 예뻐요.", "example_ja": "スカートがきれいです。"},
+    {"word": "양말", "reading": "ヤンマル", "meaning": "くつした", "example": "양말을 신어요.", "example_ja": "くつしたをはきます。"},
+    {"word": "티셔츠", "reading": "ティショチュ", "meaning": "Tシャツ", "example": "티셔츠를 샀어요.", "example_ja": "Tシャツを買いました。"},
+    {"word": "코트", "reading": "コトゥ", "meaning": "コート", "example": "코트가 따뜻해요.", "example_ja": "コートが暖かいです。"},
+    {"word": "장갑", "reading": "チャンガプ", "meaning": "手袋", "example": "장갑을 꼈어요.", "example_ja": "手袋をはめました。"},
+    {"word": "목도리", "reading": "モットリ", "meaning": "マフラー", "example": "목도리를 했어요.", "example_ja": "マフラーをしました。"},
+    {"word": "단추", "reading": "タンチュ", "meaning": "ボタン", "example": "단추가 떨어졌어요.", "example_ja": "ボタンが取れました。"},
+    {"word": "주머니", "reading": "チュモニ", "meaning": "ポケット", "example": "주머니에 넣어요.", "example_ja": "ポケットに入れます。"},
+    {"word": "우산", "reading": "ウサン", "meaning": "かさ", "example": "우산을 가져가요.", "example_ja": "かさを持っていきます。"}
+  ]
+}

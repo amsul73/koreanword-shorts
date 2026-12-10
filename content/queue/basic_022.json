@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "動物2",
+  "hook": "호랑이",
+  "words": [
+    {"word": "사자", "reading": "サジャ", "meaning": "ライオン", "example": "사자가 무서워요.", "example_ja": "ライオンが怖いです。"},
+    {"word": "호랑이", "reading": "ホランイ", "meaning": "トラ", "example": "호랑이가 커요.", "example_ja": "トラが大きいです。"},
+    {"word": "원숭이", "reading": "ウォンスンイ", "meaning": "さる", "example": "원숭이가 귀여워요.", "example_ja": "さるがかわいいです。"},
+    {"word": "기린", "reading": "キリン", "meaning": "きりん", "example": "기린은 목이 길어요.", "example_ja": "きりんは首が長いです。"},
+    {"word": "오리", "reading": "オリ", "meaning": "あひる", "example": "오리가 헤엄쳐요.", "example_ja": "あひるが泳ぎます。"},
+    {"word": "닭", "reading": "タク", "meaning": "にわとり", "example": "닭이 울어요.", "example_ja": "にわとりが鳴きます。"},
+    {"word": "양", "reading": "ヤン", "meaning": "ひつじ", "example": "양이 많아요.", "example_ja": "ひつじが多いです。"},
+    {"word": "쥐", "reading": "チュィ", "meaning": "ねずみ", "example": "쥐가 작아요.", "example_ja": "ねずみが小さいです。"},
+    {"word": "뱀", "reading": "ペム", "meaning": "へび", "example": "뱀은 무서워요.", "example_ja": "へびは怖いです。"},
+    {"word": "개미", "reading": "ケミ", "meaning": "あり", "example": "개미가 많아요.", "example_ja": "ありが多いです。"}
+  ]
+}

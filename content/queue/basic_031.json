@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "形容詞3",
+  "hook": "아름답다",
+  "words": [
+    {"word": "새롭다", "reading": "セロプタ", "meaning": "新しい", "example": "새로운 가방이에요.", "example_ja": "新しいかばんです。"},
+    {"word": "오래되다", "reading": "オレドェダ", "meaning": "古い", "example": "이 집은 오래됐어요.", "example_ja": "この家は古いです。"},
+    {"word": "어리다", "reading": "オリダ", "meaning": "幼い", "example": "동생이 어려요.", "example_ja": "弟が幼いです。"},
+    {"word": "착하다", "reading": "チャカダ", "meaning": "優しい", "example": "친구가 착해요.", "example_ja": "友達が優しいです。"},
+    {"word": "한가하다", "reading": "ハンガハダ", "meaning": "暇だ", "example": "오늘은 한가해요.", "example_ja": "今日は暇です。"},
+    {"word": "아름답다", "reading": "アルムダプタ", "meaning": "美しい", "example": "경치가 아름다워요.", "example_ja": "景色が美しいです。"},
+    {"word": "귀엽다", "reading": "クィヨプタ", "meaning": "かわいい", "example": "강아지가 귀여워요.", "example_ja": "子犬がかわいいです。"},
+    {"word": "같다", "reading": "カッタ", "meaning": "同じだ", "example": "가방이 같아요.", "example_ja": "かばんが同じです。"},
+    {"word": "다르다", "reading": "タルダ", "meaning": "違う", "example": "색이 달라요.", "example_ja": "色が違います。"},
+    {"word": "비슷하다", "reading": "ピステダ", "meaning": "似ている", "example": "둘이 비슷해요.", "example_ja": "二人が似ています。"}
+  ]
+}

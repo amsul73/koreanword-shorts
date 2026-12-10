@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "気持ち",
+  "hook": "부끄럽다",
+  "words": [
+    {"word": "싫다", "reading": "シルタ", "meaning": "嫌だ", "example": "저는 싫어요.", "example_ja": "私は嫌です。"},
+    {"word": "좋아하다", "reading": "チョアハダ", "meaning": "好きだ", "example": "고양이를 좋아해요.", "example_ja": "ねこが好きです。"},
+    {"word": "싫어하다", "reading": "シロハダ", "meaning": "嫌いだ", "example": "벌레를 싫어해요.", "example_ja": "虫が嫌いです。"},
+    {"word": "울다", "reading": "ウルダ", "meaning": "泣く", "example": "아기가 울어요.", "example_ja": "赤ちゃんが泣きます。"},
+    {"word": "졸리다", "reading": "チョルリダ", "meaning": "眠い", "example": "너무 졸려요.", "example_ja": "とても眠いです。"},
+    {"word": "신나다", "reading": "シンナダ", "meaning": "わくわくする", "example": "정말 신나요!", "example_ja": "本当にわくわくします！"},
+    {"word": "미안하다", "reading": "ミアナダ", "meaning": "すまない", "example": "정말 미안해요.", "example_ja": "本当にすみません。"},
+    {"word": "고맙다", "reading": "コマプタ", "meaning": "ありがたい", "example": "정말 고마워요.", "example_ja": "本当にありがとう。"},
+    {"word": "부끄럽다", "reading": "プックロプタ", "meaning": "恥ずかしい", "example": "좀 부끄러워요.", "example_ja": "少し恥ずかしいです。"},
+    {"word": "기분", "reading": "キブン", "meaning": "気分", "example": "기분이 좋아요.", "example_ja": "気分がいいです。"}
+  ]
+}

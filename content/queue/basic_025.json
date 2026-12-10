@@ -1,0 +1,17 @@
+{
+  "series": "basic",
+  "theme": "天気",
+  "hook": "번개",
+  "words": [
+    {"word": "맑다", "reading": "マッタ", "meaning": "晴れる", "example": "하늘이 맑아요.", "example_ja": "空が晴れています。"},
+    {"word": "흐리다", "reading": "フリダ", "meaning": "曇る", "example": "오늘은 흐려요.", "example_ja": "今日は曇っています。"},
+    {"word": "구름", "reading": "クルム", "meaning": "雲", "example": "구름이 많아요.", "example_ja": "雲が多いです。"},
+    {"word": "천둥", "reading": "チョンドゥン", "meaning": "雷", "example": "천둥이 쳐요.", "example_ja": "雷が鳴ります。"},
+    {"word": "번개", "reading": "ポンゲ", "meaning": "稲妻", "example": "번개가 번쩍해요.", "example_ja": "稲妻が光ります。"},
+    {"word": "안개", "reading": "アンゲ", "meaning": "霧", "example": "안개가 꼈어요.", "example_ja": "霧がかかりました。"},
+    {"word": "장마", "reading": "チャンマ", "meaning": "梅雨", "example": "장마가 시작됐어요.", "example_ja": "梅雨が始まりました。"},
+    {"word": "태풍", "reading": "テプン", "meaning": "台風", "example": "태풍이 와요.", "example_ja": "台風が来ます。"},
+    {"word": "기온", "reading": "キオン", "meaning": "気温", "example": "기온이 낮아요.", "example_ja": "気温が低いです。"},
+    {"word": "추위", "reading": "チュウィ", "meaning": "寒さ", "example": "추위가 심해요.", "example_ja": "寒さが厳しいです。"}
+  ]
+}
