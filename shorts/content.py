@@ -21,6 +21,16 @@ from . import config
 KATAKANA_RE = re.compile(r"^[\u30A0-\u30FF\u31F0-\u31FF ]+$")
 
 
+# 자막 오독 방지 ─ meaning(큰 뜻 자막)에 괄호 부정을 쓰지 않는다.
+# 「7時（ななじではない）」처럼 적으면 쇼츠 속도로 볼 때 괄호가 눈에 안 들어와
+# 「7時 ではない」로 읽힌다(일본어 쇼츠 58일차에서 실제 항의 댓글 발생).
+# 틀린 읽기를 짚어주려면 부정어 대신 ×로 표시할 것 → 「7時（ななじ ×）」
+PAREN_NEG_RE = re.compile(
+    r"[(（][^)）]*(?:ではない|ではなく|ではありません"
+    r"|じゃない|じゃなく|でない|ではなくて)[^)）]*[)）]"
+)
+
+
 def load_history():
     if config.HISTORY_FILE.exists():
         return json.loads(config.HISTORY_FILE.read_text(encoding="utf-8"))
@@ -45,6 +55,12 @@ def validate(kind, data):
                 assert w.get(k), f"단어 항목에 {k} 없음: {w}"
             assert KATAKANA_RE.match(w["reading"]), \
                 f"reading은 가타카나로 적어야 합니다: {w['word']} → {w['reading']}"
+            neg = PAREN_NEG_RE.search(w["meaning"])
+            assert not neg, (
+                f"'{w['word']}' 뜻 「{w['meaning']}」: 괄호 안 부정 {neg.group()} 은(는) "
+                f"뜻 자체를 부정하는 것처럼 오독됩니다. 부정어 대신 ×를 쓰세요 "
+                f"(예: 7時（ななじ ×）)"
+            )
         if data.get("hook"):
             assert data["hook"] in [w["word"] for w in data["words"]], \
                 f"hook '{data['hook']}'이 단어 목록에 없습니다 (썸네일에 빈 카드가 나옴)"
